@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this lab, please cite it as below."
+title: "LAB 77 — Operating Systems Engineering Lab"
+authors:
+  - given-names: "Mortada"
+    family-names: "Frank Walter"
+    alias: "المطور مرتضى / Developer Mortada (MURTAZA)"
+version: "1.0.0"
+date-released: "2026-12-31"
+url: "https://murtaza-omr.github.io/lab-operating-systems-engineering/"
+repository-code: "https://github.com/Murtaza-omr/lab-operating-systems-engineering"
+license: MIT
+abstract: "Interactive bilingual educational operating systems lab: CPU scheduling with Gantt chart, memory fit allocation and fragmentation, page replacement with Belady anomaly check, virtual memory TLB EAT and address translation, Banker's deadlock algorithm, disk scheduling, producer-consumer synchronization and race condition, inode file systems and bitmap, Amdahl and Little's law performance, strict OS-trace CSV analysis. Simplified/educational models labelled, synthetic samples labelled."
